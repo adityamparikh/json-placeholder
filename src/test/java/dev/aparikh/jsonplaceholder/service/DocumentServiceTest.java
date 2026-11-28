@@ -36,12 +36,13 @@ public class DocumentServiceTest {
     @Test
     public void testConvertHtmlToRtf() {
         // Create sample HTML content with various elements
-        String html = "<html><body>" +
-                     "<h1>Test Document</h1>" +
-                     "<p>This is a <b>bold</b> and <i>italic</i> paragraph.</p>" +
-                     "<ul><li>First item</li><li>Second item</li></ul>" +
-                     "<ol><li>Numbered item 1</li><li>Numbered item 2</li></ol>" +
-                     "</body></html>";
+        String html = """
+                <html><body>\
+                <h1>Test Document</h1>\
+                <p>This is a <b>bold</b> and <i>italic</i> paragraph.</p>\
+                <ul><li>First item</li><li>Second item</li></ul>\
+                <ol><li>Numbered item 1</li><li>Numbered item 2</li></ol>\
+                </body></html>""";
 
         // Test conversion to RTF
         byte[] rtfBytes = documentService.convertHtmlToRtf(html);
